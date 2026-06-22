@@ -1,0 +1,33 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace AnimalKingdom
+{
+    public abstract class Animal:IMakeNoise,IMakeTrick
+    {
+        protected string name;
+        protected int age;
+
+        public string Name 
+        {
+            get { return name; } 
+            set { name = value; }
+        } 
+        public int Age
+        {
+            get { return age; }
+            set { age = value; }
+        }
+
+        public Animal(string name, int age)
+        {
+            this.Name = name;
+            this.Age = age;
+        }
+        public string MakeNoise() => $"My name is {Name}, I am {Age} old.";
+        public string MakeTrick() => "Look at my trick!";
+    }
+}

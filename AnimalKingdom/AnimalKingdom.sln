@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnimalKingdom", "AnimalKingdom\AnimalKingdom.csproj", "{4A89F98D-1494-4284-A5DE-AB21142315F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AnimalKingdom2", "AnimalKingdom2\AnimalKingdom2.csproj", "{72D55799-354B-4597-8EF8-F0CF9278D726}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A89F98D-1494-4284-A5DE-AB21142315F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A89F98D-1494-4284-A5DE-AB21142315F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A89F98D-1494-4284-A5DE-AB21142315F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A89F98D-1494-4284-A5DE-AB21142315F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72D55799-354B-4597-8EF8-F0CF9278D726}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72D55799-354B-4597-8EF8-F0CF9278D726}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72D55799-354B-4597-8EF8-F0CF9278D726}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72D55799-354B-4597-8EF8-F0CF9278D726}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AC8C002C-BAF4-4205-B60E-30E3E2C4181A}
+	EndGlobalSection
+EndGlobal
